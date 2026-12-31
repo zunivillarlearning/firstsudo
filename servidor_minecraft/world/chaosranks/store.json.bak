@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "seeded": true,
+  "revision": 0,
+  "ranks": {
+    "player": {
+      "id": "player",
+      "label": "PLAYER",
+      "icon": "person",
+      "textColor": 16777215,
+      "iconColor": 16777215,
+      "bgColor": 8026746,
+      "bold": false,
+      "priority": 1,
+      "defaultRank": true,
+      "opRank": false,
+      "nameRgb": 14540253,
+      "nameBold": false,
+      "separator": "»",
+      "separatorColor": 11184810,
+      "messageColor": 16777215
+    },
+    "op": {
+      "id": "op",
+      "label": "OP",
+      "icon": "crown",
+      "textColor": 16777215,
+      "iconColor": 16777215,
+      "bgColor": 16761600,
+      "bold": false,
+      "priority": 99,
+      "defaultRank": false,
+      "opRank": true,
+      "nameRgb": 16761600,
+      "nameBold": true,
+      "separator": "-\u003e",
+      "separatorColor": 9079434,
+      "messageColor": 16769357
+    }
+  },
+  "players": {}
+}

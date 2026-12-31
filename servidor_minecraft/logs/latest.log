@@ -1,0 +1,696 @@
+[00:00:01] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating YouTube visitor id succeeded, new one is CgtDdm5LOUxONGNIbyiBttbZBjIKCgJVUxIEGgAgKToCCAFIAWKtAgqqAkN0d0JDQVVTamdFQnJkcE9DY2htQUJtdVFKWE1CZWZ0V0RzbnZDMG9wUVJydkNHM1pmcHNzelhEMGV2eEgzaHQ0Vk5uZ1NhVFRuWG5qVUJjSmZuWDdIVnhiTnZZWHRzRmMyam5LdVNQOHc2VUJxMFRHRzI0OGtvaTdxS0pvcktseEcwTHRXRE5KY0x6akFKUW5HdzZHam1KdW1LVFZPZmNrZ2Z4NkJoazctMWpHdmhxdkZFNnBaRnQtWTdhZldTamROaWRtM2ZvS0FVeVJRSFBIekRxQ1lIbkxxczBpWXVKeDhYUTZGOUlBUUpxdzRxUUlpeGxQLUM2Q0xrWWg1elpuZ0VJMlhEeWN4Zkg3NE5maVFLeEM5RkFXa05EQVRxVFBCMllaYkRyQ3c%3D, next update will be after 600 seconds.
+[00:00:01] [lava-daemon-pool-info-loader-2-thread-1/WARN]: Suspicious exception for loading item https://www.youtube.com/watch?v=7o0eR57MUpg
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:01] [music_disc_maker-fabricate/WARN]: Failed to load URL (https://www.youtube.com/watch?v=7o0eR57MUpg) [BOT_CHECK] IOS: This video requires login.
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:01] [music_disc_maker-fabricate/INFO]: Rotated the YouTube session (generation 1)
+[00:00:01] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating YouTube visitor id succeeded, new one is Cgs3MjhjM2NKd3YxSSiBttbZBjIKCgJVUxIEGgAgNToCCAFIAWKtAgqqAkN0d0JDQVVTamdFQnJkcE9DWTQ0VE41MHpqQl8zMTVYRVo2YzctMVM5cm5wZ3FvVlRPVEc4ZV84VkVvNlN3Q05TanRXWDJYVWt6SHJjYWluXzBER1gzOElJQXZCNG83OW1CS29SLUhxVWdhOVc5aDRZcUJHQ05NQlVxOFc1QW1fLW9vRnpWbzBXeVpid0lkd09YcnBTQTlxUXRWTmZUYWYxM1BscXZ4VGRqNzRyRjBwaVl6WGp5RUEyRGZjcUxBT2JyVTlYanI5S0FVeVJRSFBIekRxVGFtNks5Q3A4dHJIdzNCdTRtY0hTWk43Mkp3M01Vb0FEQlFKWlRmaXBwQzJoZ3Q3WEdsT0ptRUNYc3h4aTJJQ1lGUWJ4X1ozTHVUb3d4dnk2a0dKRFE%3D, next update will be after 600 seconds.
+[00:00:01] [lava-daemon-pool-info-loader-2-thread-1/WARN]: Suspicious exception for loading item https://www.youtube.com/watch?v=7o0eR57MUpg
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:01] [music_disc_maker-fabricate/WARN]: Failed to load URL (https://www.youtube.com/watch?v=7o0eR57MUpg) [BOT_CHECK] IOS: This video requires login.
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:01] [music_disc_maker-fabricate/INFO]: Rotated the YouTube session (generation 2)
+[00:00:01] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating YouTube visitor id succeeded, new one is CgtRbnR6Z0YxajFISSiBttbZBjIKCgJVUxIEGgAgLToCCAFIAWKtAgqqAkN0d0JDQVVTamdFQnJkcE9DY2dQREtIaWpURWt2OEFwalNvUC00OHZ2Uy01ZTVFSEVjeVZkMV9RM3djYVpZaTZ0bW13RUF6bnBhQWRtLVNwSmoxSEp5RmxmMUwzQm13ZzlzWFc1XzhUc2RmU2R5dkFOQkRMUUlhNi1BSFNQRl9iYUF6T013Vi1WWjFRYk5IN3FKc3hPSGZmeWU5ckNIVlN3Vk5mMHV0NDNWMlJDamtjZVhjVEpPYmZLSDJZbW90TVhtTXc3TExrS0FVeVJRSFBIekRxSmxOa21sS3MzVGc2T2xZc00ySDlOQzNiT21GUVFuUEdaRTdGQm1hMzQ4NlJ2czc0cTZGbkQzd2gwWF9fWWhmdG56Ql9Ucjk0cmhHTnJjbWxiUEZvQmc%3D, next update will be after 600 seconds.
+[00:00:02] [lava-daemon-pool-info-loader-2-thread-1/WARN]: Suspicious exception for loading item https://www.youtube.com/watch?v=7o0eR57MUpg
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:02] [music_disc_maker-fabricate/WARN]: Failed to load URL (https://www.youtube.com/watch?v=7o0eR57MUpg) [BOT_CHECK] IOS: This video requires login.
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:02] [music_disc_maker-fabricate/INFO]: Rotated the YouTube session (generation 3)
+[00:00:02] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating YouTube visitor id succeeded, new one is Cgt6ZFdPcWMxdmp5RSiCttbZBjIKCgJVUxIEGgAgaToCCAFIAWKtAgqqAkN0d0JDQVVTamdFQnJkcE9DV0ZVNi1uQmxCb2RESGphRjhpYkV5eGViTlM1bjJFRjEtUUhpbWFlOHFqR1pMcDRiekxrNllKYXJiSTVLRzZNSmpYMDNUOHZRblhSdENlX3lQNE5CaXRxbnY5Q2I2LUt0NTBDaG10OVdQSUZoMDdvbjdlenBZZFZzMGN0YnN0UXlZX1dNV0dmeU9NUXFGOU9kRFBUZGdLd1pfdWh6Wnp6U0ZLTFJBZ0JINGlsTXN5ekFMbWxLVk9tS0FVeVJRSFBIekRxOUpqNkx6N2dndnZBOUhTSFZtd09ISTZRaUYtWTJDZGVVUVBpUnRRRUplZzVfTy11b1hTT2FHSFBfSVJRZzVJMG5Eck4zTklxOElhYlEydmpTbjh0REE%3D, next update will be after 600 seconds.
+[00:00:02] [lava-daemon-pool-info-loader-2-thread-1/WARN]: Suspicious exception for loading item https://www.youtube.com/watch?v=7o0eR57MUpg
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:02] [music_disc_maker-fabricate/WARN]: Failed to load URL (https://www.youtube.com/watch?v=7o0eR57MUpg) [BOT_CHECK] IOS: This video requires login.
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:02] [music_disc_maker-fabricate/INFO]: Rotated the YouTube session (generation 4)
+[00:00:02] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating YouTube visitor id succeeded, new one is CgtMWHBvSU4ybzZoRSiCttbZBjIKCgJVUxIEGgAgKToCCAFIAWKuAgqrAkN0MEJDQVVTandFQnJkcE9DVUZwR0wzd2ZGZXVpQ2tWcXJaZVMxYXY5QnU0ZmRnaGpIZUpjX1V6UWZmdUZOb09GTFlOeXRNbHQxQjlaSmtjWHNlenVyZHRwSFBTYklRb2h4bEVyM1lwUFpqTTBkVjRuZnNaM2dwS0U4Y2UyT0M5X3dxSE45d0F2VTVvVEJQaHk5LU5FSnBkSUVJSVgzVDc1MmJ3UjV3c1U4MDVKUHlhMHB1bXNsb0UwOHZ2UHVLcVV0TW1HMERBakNnRk1rVUJ6eDh3NnJkRmpEbUR6YXpMbkZ5Z1VqRVFQdVJoUWE2Wm5IVF9BOHVTNFktSWhFQjJSUFhqODBIS1hxRWVqRmlybVR2b3BMMDlKR01ISk1TQUJrb2tReFI1WndJ, next update will be after 600 seconds.
+[00:00:02] [lava-daemon-pool-info-loader-2-thread-1/WARN]: Suspicious exception for loading item https://www.youtube.com/watch?v=7o0eR57MUpg
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:02] [music_disc_maker-fabricate/WARN]: Failed to load URL (https://www.youtube.com/watch?v=7o0eR57MUpg) [BOT_CHECK] IOS: This video requires login.
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+dev.lavalink.youtube.AllClientsFailedException: (yts.version: 1.18.2) All clients failed to load the item.
+
+Client [IOS] failed: This video requires login.
+	at dev.lavalink.youtube.clients.skeleton.Client.getPlayabilityStatus(Client.java:94)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadTrackInfoFromInnertube(NonMusicClient.java:163)
+	at dev.lavalink.youtube.clients.skeleton.NonMusicClient.loadVideo(NonMusicClient.java:432)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.lambda$routeFromVideoId$7(YoutubeAudioSourceManager.java:386)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:249)
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItemOnce(YoutubeAudioSourceManager.java:267) ~[?:?]
+	at dev.lavalink.youtube.YoutubeAudioSourceManager.loadItem(YoutubeAudioSourceManager.java:205) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItemOnce(DefaultAudioPlayerManager.java:442) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.checkSourcesForItem(DefaultAudioPlayerManager.java:423) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:154) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.loadItemSync(DefaultAudioPlayerManager.java:167) ~[?:?]
+	at com.sedmelluq.discord.lavaplayer.player.DefaultAudioPlayerManager.lambda$loadItem$0(DefaultAudioPlayerManager.java:184) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[00:00:02] [music_disc_maker-fabricate/WARN]: Used up the retry limit (5 attempts): BOT_CHECK
+[00:00:03] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating SoundCloud client ID (current is null).
+[00:00:03] [lava-daemon-pool-info-loader-2-thread-1/INFO]: Updating SoundCloud client ID succeeded, new ID is wWpjnJprPZHR7iMxKjkXiVEcOEGPrC6t.
+[00:00:03] [music_disc_maker-fabricate/INFO]: No matching track on the alternate sources for (https://www.youtube.com/watch?v=7o0eR57MUpg)
+[00:00:03] [music_disc_maker-fabricate/WARN]: URL resolution failed [NO_ALTERNATIVE_FOUND] url=https://www.youtube.com/watch?v=7o0eR57MUpg&list=RD7o0eR57MUpg&start_radio=1 detail=searched "Mamaguebo (Shot @Antisocial_Studios)" on the alternate sources with no usable copy
+[00:04:50] [Server thread/ERROR]: Failed to set skin 'web:https://ely.by/skins/s5568562'
+java.util.concurrent.CompletionException: Invalid image content type: text/html; charset=UTF-8
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:162) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_5383(class_1255.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: net.lionarius.skinrestorer.exception.TransparentException: Invalid image content type: text/html; charset=UTF-8
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$2(SkinService.java:89) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	... 14 more
+Caused by: org.mineskin.exception.MineSkinRequestException: Invalid image content type: text/html; charset=UTF-8
+	at knot/net.lionarius.skinrestorer.mineskin.Java11RequestHandler.wrapResponse(Java11RequestHandler.java:68) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.mineskin.Java11RequestHandler.postJson(Java11RequestHandler.java:137) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/org.mineskin.MineSkinClientImpl$QueueClientImpl.lambda$queueUrl$1(MineSkinClientImpl.java:139) ~[org_mineskin_java-client-3.4.0-fa887e1859137c97.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	... 1 more
+[00:04:56] [Server thread/ERROR]: Failed to set skin 'web:https://ely.by/skins/s5568562'
+java.util.concurrent.CompletionException: Invalid image content type: text/html; charset=UTF-8
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:162) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18857(class_1255.java:145) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:810) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:815) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: net.lionarius.skinrestorer.exception.TransparentException: Invalid image content type: text/html; charset=UTF-8
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$2(SkinService.java:89) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	... 15 more
+Caused by: org.mineskin.exception.MineSkinRequestException: Invalid image content type: text/html; charset=UTF-8
+	at knot/net.lionarius.skinrestorer.mineskin.Java11RequestHandler.wrapResponse(Java11RequestHandler.java:68) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.mineskin.Java11RequestHandler.postJson(Java11RequestHandler.java:137) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/org.mineskin.MineSkinClientImpl$QueueClientImpl.lambda$queueUrl$1(MineSkinClientImpl.java:139) ~[org_mineskin_java-client-3.4.0-fa887e1859137c97.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	... 1 more
+[00:07:51] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yo no ecucho tu sabe
+[00:07:57] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » A
+[00:08:02] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » sida de velda
+[00:08:14] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » q bonito ta quedando en delda
+[00:08:16] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » velda*
+[00:08:24] [Server thread/INFO]: [Not Secure] OP blunt -> taquedando
+[00:08:24] [Server thread/INFO]: [Not Secure] OP blunt -> ta
+[00:08:26] [Server thread/INFO]: [Not Secure] OP blunt -> quedando
+[00:08:28] [Server thread/INFO]: [Not Secure] OP blunt -> ta
+[00:08:29] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » SIDOSO
+[00:08:29] [Server thread/INFO]: [Not Secure] OP blunt -> que
+[00:08:30] [Server thread/INFO]: [Not Secure] OP blunt -> da
+[00:08:33] [Server thread/INFO]: [Not Secure] PLAYER psiquica » y ahora e que le falta pa
+[00:09:13] [Server thread/ERROR]: Failed to set skin 'mojang:aimraf'
+java.util.concurrent.CompletionException: not found
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:162) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18857(class_1255.java:145) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:810) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:815) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: net.lionarius.skinrestorer.exception.TransparentException: not found
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$2(SkinService.java:89) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	... 15 more
+Caused by: java.lang.IllegalStateException: not found
+	at knot/net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:51) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.lambda$new$0(MojangSkinProvider.java:43) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.minecraft.class_3312.method_14509(class_3312.java:95) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_3312.method_14515(class_3312.java:150) ~[server-intermediary.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:74) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:40) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:17) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$0(SkinService.java:79) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.Optional.map(Optional.java:260) ~[?:?]
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$1(SkinService.java:79) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	... 1 more
+[00:09:38] [Server thread/ERROR]: Failed to set skin 'mojang:totito1'
+java.util.concurrent.CompletionException: not found
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:162) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_5383(class_1255.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: net.lionarius.skinrestorer.exception.TransparentException: not found
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$2(SkinService.java:89) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	... 14 more
+Caused by: java.lang.IllegalStateException: not found
+	at knot/net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:51) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.lambda$new$0(MojangSkinProvider.java:43) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.minecraft.class_3312.method_14509(class_3312.java:95) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_3312.method_14515(class_3312.java:150) ~[server-intermediary.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:74) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:40) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:17) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$0(SkinService.java:79) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.Optional.map(Optional.java:260) ~[?:?]
+	at knot/net.lionarius.skinrestorer.skin.SkinService.lambda$setSkinAsync$1(SkinService.java:79) ~[skinrestorer-2.11.1+1.21-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	... 1 more
+[00:12:03] [Server thread/INFO]: [Not Secure] PLAYER psiquica » quien tiene un libro de eficiencia al menos 3
+[00:12:22] [Server thread/INFO]: [Not Secure] PLAYER psiquica » o que me encanta el pico
+[00:19:06] [Server thread/WARN]: psiquica moved too quickly! 5.688243273359149,-2.0,8.073145968854078
+[00:21:32] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player 316a6627-60a7-3101-8fab-8f2951ca43a4 timed out
+[00:21:32] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Reconnecting player psiquica
+[00:21:32] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Sent secret to psiquica
+[00:21:42] [Server thread/INFO]: psiquica lost connection: Timed out
+[00:21:42] [Server thread/INFO]: PLAYER psiquica left the game
+[00:21:42] [Server thread/INFO]: [voicechat] Disconnecting client psiquica
+[00:22:03] [Server thread/INFO]: psiquica[/127.184.98.85:54759] logged in with entity id 196931 at (-5058.3851915381065, 83.0, -3757.9917256389767)
+[00:22:03] [Server thread/INFO]: Sending server config values to client
+[00:22:03] [Server thread/INFO]: PLAYER psiquica joined the game
+[00:22:03] [Server thread/INFO]: Receiving client config
+[00:22:03] [Server thread/INFO]: [voicechat] Received secret request of psiquica (20)
+[00:22:03] [Server thread/INFO]: [voicechat] Sent secret to psiquica
+[00:22:08] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 316a6627-60a7-3101-8fab-8f2951ca43a4
+[00:22:09] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 316a6627-60a7-3101-8fab-8f2951ca43a4
+[00:22:09] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player psiquica (316a6627-60a7-3101-8fab-8f2951ca43a4) successfully connected to voice chat
+[00:23:08] [Server thread/INFO]: vc1x lost connection: Disconnected
+[00:23:08] [Server thread/INFO]: PLAYER vc1x left the game
+[00:23:08] [Server thread/INFO]: [voicechat] Disconnecting client vc1x
+[00:25:53] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » la trompetaaaaa
+[00:27:17] [Server thread/INFO]: [Not Secure] OP blunt -> aura
+[00:27:19] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » FR
+[00:29:27] [Server thread/INFO]: [Not Secure] PLAYER aimrafa » pelea epica
+[00:30:16] [Server thread/INFO]: OP blunt was slain by PLAYER aimrafa
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:16] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/INFO]: PLAYER aimrafa was slain by PLAYER thunderlord
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:30:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:34:20] [Server thread/INFO]: [Not Secure] OP blunt -> novaskin
+[00:38:23] [Server thread/INFO]: [Not Secure] PLAYER psiquica » aye bra
+[00:43:44] [Server thread/INFO]: [Not Secure] OP blunt -> manda tpa
+[00:44:48] [Server thread/INFO]: OP blunt fell from a high place
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:48] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:44:53] [Server thread/INFO]: [Not Secure] PLAYER psiquica » f
+[00:44:57] [Server thread/INFO]: [Not Secure] OP blunt -> JAJDAJKAKJAKJADAD
+[00:45:56] [Server thread/INFO]: OP blunt fell from a high place
+[00:45:56] [Server thread/WARN]: Tried to add entity minecraft:item but it was marked as removed already
+[00:45:59] [Server thread/INFO]: [Not Secure] OP blunt -> gang
+[00:46:21] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » omar
+[00:46:31] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » come here cuh i need to
+[00:46:34] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » ur opinio
+[00:46:53] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » cuh i dont want to
+[00:46:54] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » tbh}
+[00:47:03] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » which looks betta
+[00:47:12] [Server thread/INFO]: [Not Secure] PLAYER psiquica » que betta
+[00:47:12] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » sakura or+}
+[00:47:14] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » thi}
+[00:47:21] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » NIGG
+[00:47:24] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » I COUNTED
+[00:47:26] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » }
+[00:47:38] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » valla o sakura para rellenar}
+[00:48:13] [Server thread/WARN]: Mismatch in destroy block pos: class_2338{x=-5077, y=86, z=-3763} class_2338{x=-5078, y=86, z=-3764}
+[00:48:34] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » u guys came here ahurita making all that bulla
+[00:48:40] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » i gen went quiet for a year
+[00:49:07] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » im what
+[00:49:15] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » huh}
+[00:49:59] [Server thread/INFO]: [Not Secure] PLAYER psiquica » prende
+[00:50:15] [Server thread/INFO]: [Not Secure] PLAYER psiquica » YASUO
+[00:50:26] [Server thread/INFO]: [Not Secure] PLAYER psiquica » repeta
+[00:51:15] [Server thread/INFO]: [Not Secure] PLAYER psiquica » no
+[00:51:25] [Server thread/INFO]: [Not Secure] PLAYER psiquica » soy un lobo solitario
+[00:51:38] [Server thread/INFO]: [Not Secure] PLAYER psiquica » les gusta mi base tho
+[00:52:31] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yo soy el obrero
+[00:52:37] [Server thread/INFO]: [Not Secure] OP blunt -> ITS HIM
+[00:52:38] [Server thread/INFO]: [Not Secure] PLAYER psiquica » voy a hacer otra cosa abajo
+[00:52:51] [Server thread/INFO]: [Not Secure] PLAYER psiquica » voy a hacer una bajada y una mesa de encantamiento
+[00:53:06] [Server thread/INFO]: [Not Secure] PLAYER psiquica » e algo asi
+[00:53:27] [Server thread/INFO]: [Not Secure] PLAYER psiquica » quiero hacer una área de pole dance tmb
+[00:53:49] [Server thread/INFO]: [Not Secure] PLAYER psiquica » tan matching
+[00:54:03] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yo me pondre un traje mañana
+[00:54:07] [Server thread/INFO]: [Not Secure] PLAYER psiquica » o una de obrero
+[00:54:27] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yu bro
+[00:54:34] [Server thread/INFO]: [Not Secure] PLAYER psiquica » no
+[00:54:55] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yu
+[00:55:09] [Server thread/INFO]: [Not Secure] PLAYER psiquica » enseñame la cosa de disco
+[00:55:17] [Server thread/INFO]: [Not Secure] PLAYER psiquica » noo
+[00:55:33] [Server thread/INFO]: [Not Secure] PLAYER psiquica » nop
+[00:55:57] [Server thread/INFO]: [Not Secure] PLAYER psiquica » to al 100
+[00:56:04] [Server thread/INFO]: [Not Secure] PLAYER psiquica » enseñame ese item pli
+[00:56:11] [Server thread/INFO]: [Not Secure] PLAYER psiquica » busca disco
+[00:56:18] [Server thread/INFO]: [Not Secure] PLAYER psiquica » son como decoración
+[00:56:31] [Server thread/INFO]: [Not Secure] PLAYER psiquica » pa velo a ve si vale la pena
+[00:56:50] [Server thread/INFO]: [Not Secure] PLAYER psiquica » noo son como una decoración
+[00:56:54] [Server thread/INFO]: [Not Secure] PLAYER psiquica » y hay varios colores
+[00:57:15] [Server thread/INFO]: [Not Secure] PLAYER psiquica » noo
+[00:57:36] [Server thread/INFO]: [Not Secure] PLAYER psiquica » chritsmas light se llama
+[00:58:03] [Server thread/INFO]: [Not Secure] PLAYER psiquica » de disco teca
+[00:58:08] [Server thread/INFO]: [Not Secure] PLAYER psiquica » si
+[00:58:31] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player 316a6627-60a7-3101-8fab-8f2951ca43a4 timed out
+[00:58:31] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Reconnecting player psiquica
+[00:58:31] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Sent secret to psiquica
+[00:58:33] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 316a6627-60a7-3101-8fab-8f2951ca43a4
+[00:58:34] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 316a6627-60a7-3101-8fab-8f2951ca43a4
+[00:58:34] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player psiquica (316a6627-60a7-3101-8fab-8f2951ca43a4) successfully connected to voice chat
+[00:58:58] [Server thread/INFO]: [Not Secure] PLAYER psiquica » no creo
+[01:00:24] [Server thread/INFO]: [Not Secure] PLAYER psiquica » ese no
+[01:00:50] [Server thread/INFO]: [Not Secure] PLAYER psiquica » christmas light buca
+[01:01:00] [Server thread/INFO]: [Not Secure] PLAYER psiquica » en el buscador de crafteos
+[01:01:36] [Server thread/INFO]: [Not Secure] PLAYER psiquica » bru this ugly af
+[01:01:48] [Server thread/INFO]: [Not Secure] PLAYER psiquica » bueeeno
+[01:02:45] [Server thread/INFO]: [Not Secure] PLAYER psiquica » mirenme lo ojo
+[01:02:50] [Server thread/INFO]: [Not Secure] PLAYER psiquica » de lo bate
+[01:03:07] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yo la hice asi
+[01:03:39] [Server thread/INFO]: [Not Secure] PLAYER psiquica » quisiera que la armadura se pueda hacer invisible
+[01:04:16] [Server thread/INFO]: [Not Secure] PLAYER psiquica » pasenme su skin y les hago un traje
+[01:05:14] [Server thread/INFO]: [Not Secure] PLAYER psiquica » 256 bloques
+[01:05:36] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yo soy un magnate no puedo hacer eso
+[01:05:44] [Server thread/INFO]: [Not Secure] PLAYER psiquica » voy a mandar a un chuki mio
+[01:06:02] [Server thread/INFO]: [Not Secure] PLAYER psiquica » voy a hacer un casino
+[01:06:05] [Server thread/INFO]: [Not Secure] PLAYER psiquica » aight
+[01:07:31] [Server thread/INFO]: [Not Secure] PLAYER psiquica » y to eto faro
+[01:07:36] [Server thread/INFO]: [Not Secure] PLAYER psiquica » y yo queriendo
+[01:08:08] [Server thread/INFO]: [Not Secure] PLAYER psiquica » cuando matamos el dragon
+[01:08:31] [Server thread/INFO]: [Not Secure] PLAYER psiquica » .
+[01:08:41] [Server thread/INFO]: [Not Secure] PLAYER psiquica » ASIMETRICO
+[01:10:05] [Server thread/INFO]: [Not Secure] PLAYER psiquica » quitalo
+[01:10:51] [Server thread/INFO]: [Not Secure] PLAYER psiquica » prende perra
+[01:11:18] [Server thread/INFO]: [Not Secure] PLAYER psiquica » yo
+[01:11:40] [Server thread/INFO]: [Not Secure] PLAYER psiquica » miren mi mochila
+[01:12:03] [Server thread/INFO]: [Not Secure] PLAYER psiquica » qura
+[01:12:36] [Server thread/INFO]: [Not Secure] PLAYER psiquica » encantenme
+[01:13:12] [Server thread/INFO]: [Not Secure] PLAYER psiquica » era eso
+[01:13:25] [Server thread/INFO]: [Not Secure] PLAYER psiquica » encantenme
+[01:14:44] [Server thread/INFO]: PLAYER psiquica has made the advancement [Enchanter]
+[01:14:51] [Server thread/INFO]: [Not Secure] PLAYER psiquica » BRUH
+[01:15:11] [Server thread/INFO]: [Not Secure] PLAYER psiquica » cómo se desencanta
+[01:15:24] [Server thread/INFO]: [Not Secure] OP blunt -> afiladora
+[01:16:43] [Server thread/INFO]: [Not Secure] PLAYER psiquica » ay
+[01:16:50] [Server thread/INFO]: [Not Secure] PLAYER psiquica » dame hombro
+[01:19:04] [Server thread/INFO]: [Not Secure] PLAYER psiquica » mete pitola Yu para hacerme una sesión de fotos
+[01:22:52] [Server thread/INFO]: [Not Secure] OP blunt -> kkkkkkkkkkkkkkkkkkkkkkk
+[01:23:01] [Server thread/INFO]: [Not Secure] PLAYER psiquica » conel korazon roto
+[01:23:10] [Server thread/INFO]: [Not Secure] PLAYER psiquica » siempre ke yo miro tu foto
+[01:23:15] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » como losornago mio
+[01:23:59] [Server thread/INFO]: [Not Secure] PLAYER psiquica » se muere tung tung sahur en doomsday
+[01:24:05] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » coño
+[01:24:59] [Server thread/INFO]: [Not Secure] OP blunt -> weo
+[01:25:01] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » yo
+[01:25:04] [Server thread/INFO]: [Not Secure] PLAYER psiquica » klk
+[01:25:06] [Server thread/INFO]: [Not Secure] OP blunt -> nana nvm
+[01:25:08] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » nigga
+[01:25:10] [Server thread/INFO]: [Not Secure] PLAYER psiquica » FUCK U
+[01:25:11] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » talk
+[01:25:11] [Server thread/INFO]: [Not Secure] OP blunt -> dejame ver que esta haciendo esta niña
+[01:25:20] [Server thread/INFO]: [Not Secure] OP blunt -> tienes el vc
+[01:25:21] [Server thread/INFO]: [Not Secure] OP blunt -> mute
+[01:25:25] [Server thread/INFO]: [Not Secure] OP blunt -> si
+[01:25:32] [Server thread/INFO]: [Not Secure] OP blunt -> dale denuevo
+[01:25:36] [Server thread/INFO]: [Not Secure] OP blunt -> a esa misma tecla
+[01:25:39] [Server thread/INFO]: [Not Secure] PLAYER psiquica » casa de mc ideas
+[01:25:48] [Server thread/INFO]: [Not Secure] PLAYER psiquica » ay no era aki
+[01:25:49] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » no quiero habla}
+[01:25:57] [Server thread/INFO]: [Not Secure] PLAYER psiquica » ay ombeee
+[01:26:06] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » maso
+[01:26:08] [Server thread/INFO]: [Not Secure] PLAYER pierouwu » por
+[01:26:18] [Server thread/INFO]: [Not Secure] PLAYER psiquica » omar
+[01:26:21] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » yo
+[01:26:29] [Server thread/INFO]: [Not Secure] PLAYER psiquica » me das yierrito uwu
+[01:26:32] [Server thread/INFO]: [Not Secure] PLAYER thunderlord » yes
+[01:26:33] [Server thread/INFO]: 存档数据已保存
+[01:26:33] [Server thread/INFO]: Stopping server
+[01:26:33] [Server thread/INFO]: Saving players
+[01:26:33] [Server console handler/ERROR]: Exception handling console input
+java.io.IOException: Input/output error
+	at java.base/java.io.FileInputStream.readBytes(Native Method) ~[?:?]
+	at java.base/java.io.FileInputStream.read(FileInputStream.java:287) ~[?:?]
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345) ~[?:?]
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420) ~[?:?]
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171) ~[?:?]
+	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:188) ~[?:?]
+	at java.base/java.io.BufferedReader.fill(BufferedReader.java:160) ~[?:?]
+	at java.base/java.io.BufferedReader.implReadLine(BufferedReader.java:370) ~[?:?]
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:347) ~[?:?]
+	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:436) ~[?:?]
+	at knot/net.minecraft.class_3176$1.run(class_3176.java:103) [server-intermediary.jar:?]
+[01:26:34] [Server thread/INFO]: psiquica lost connection: Server closed
+[01:26:34] [Server thread/INFO]: PLAYER psiquica left the game
+[01:26:34] [Server thread/INFO]: Saving worlds
+[01:26:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:26:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:26:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:26:34] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:26:34] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:26:34] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:26:34] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[01:26:35] [Server thread/INFO]: Unloading server configs...
+[01:26:35] [Server thread/INFO]: Sending config unload event for backpacked.backpack.toml
+[01:26:35] [Server thread/INFO]: Sending config unload event for backpacked.wandering_trader.toml
+[01:26:35] [Server thread/INFO]: Sending config unload event for backpacked.pickpocketing.toml
+[01:26:35] [Server thread/INFO]: Sending config unload event for backpacked.augments.toml
+[01:26:35] [Server thread/INFO]: Finished unloading server configs
